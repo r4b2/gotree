@@ -1,0 +1,36 @@
+# Builds gotree from the latest main branch. Install: makepkg -si (run in this folder)
+pkgname=gotree-git
+pkgver=0.7.0.r0.gf149c1e
+pkgrel=1
+pkgdesc="k9s-style TUI for many git repos and their worktrees"
+arch=('x86_64' 'aarch64')
+url="https://github.com/yggdrion/gotree"
+license=('unknown')
+depends=('git')
+makedepends=('git' 'go')
+provides=('gotree')
+conflicts=('gotree')
+source=("gotree::git+$url.git")
+sha256sums=('SKIP')
+
+pkgver() {
+  cd gotree
+  git describe --long --tags --abbrev=7 | sed 's/^v//;s/\([^-]*-g\)/r\1/;s/-/./g'
+}
+
+build() {
+  cd gotree
+  # static like the goreleaser builds, so no runtime libs
+  export CGO_ENABLED=0 GOFLAGS="-trimpath -mod=readonly -modcacherw"
+  go build -ldflags "-s -w -X main.version=${pkgver}" -o gotree .
+}
+
+check() {
+  cd gotree
+  go test ./...
+}
+
+package() {
+  cd gotree
+  install -Dm755 gotree "$pkgdir/usr/bin/gotree"
+}

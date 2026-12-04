@@ -1,0 +1,5 @@
+src/
+pkg/
+gotree/
+*.pkg.tar.*
+.SRCINFO
