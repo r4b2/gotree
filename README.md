@@ -4,12 +4,12 @@ A terminal UI for managing many git repos at once. It lists every repo in a fold
 
 ## Install
 
-- macOS: `brew install yggdrion/tap/gotree`
-- Windows and Linux: download the archive for your platform from the [releases page](https://github.com/yggdrion/gotree/releases).
-- With Go: `go install github.com/yggdrion/gotree@latest`
+- macOS: `brew install r4b2/tap/gotree`
+- Windows and Linux: download the archive for your platform from the [releases page](https://github.com/r4b2/gotree/releases).
+- With Go: `go install github.com/r4b2/gotree@latest`
 - Arch Linux: build and install from source with the bundled PKGBUILD (to update, run it again):
   ```sh
-  git clone https://github.com/yggdrion/gotree.git && cd gotree/packaging/arch && makepkg -si
+  git clone https://github.com/r4b2/gotree.git && cd gotree/packaging/arch && makepkg -si
   ```
 
 ## Shell integration

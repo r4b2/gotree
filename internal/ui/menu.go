@@ -4,7 +4,7 @@ import (
 	"fmt"
 
 	tea "charm.land/bubbletea/v2"
-	"github.com/yggdrion/gotree/internal/repo"
+	"github.com/r4b2/gotree/internal/repo"
 )
 
 type menuItem struct {

@@ -5,7 +5,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/yggdrion/gotree/internal/repo"
+	"github.com/r4b2/gotree/internal/repo"
 )
 
 type row struct {

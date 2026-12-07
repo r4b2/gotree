@@ -1,4 +1,4 @@
-module github.com/yggdrion/gotree
+module github.com/r4b2/gotree
 
 go 1.27
 

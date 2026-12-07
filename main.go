@@ -6,7 +6,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/yggdrion/gotree/internal/ui"
+	"github.com/r4b2/gotree/internal/ui"
 )
 
 // version is set by ldflags: -X main.version=...
