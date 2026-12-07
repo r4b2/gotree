@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/yggdrion/gotree/internal/repo"
+	"github.com/r4b2/gotree/internal/repo"
 )
 
 func TestVisibleRows(t *testing.T) {

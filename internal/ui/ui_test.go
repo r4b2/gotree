@@ -9,8 +9,8 @@ import (
 	"time"
 
 	tea "charm.land/bubbletea/v2"
-	"github.com/yggdrion/gotree/internal/config"
-	"github.com/yggdrion/gotree/internal/repo"
+	"github.com/r4b2/gotree/internal/config"
+	"github.com/r4b2/gotree/internal/repo"
 )
 
 func TestPlanBatch(t *testing.T) {

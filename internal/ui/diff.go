@@ -6,7 +6,7 @@ import (
 
 	"charm.land/lipgloss/v2"
 	"github.com/charmbracelet/x/ansi"
-	"github.com/yggdrion/gotree/internal/repo"
+	"github.com/r4b2/gotree/internal/repo"
 )
 
 type diffState struct {

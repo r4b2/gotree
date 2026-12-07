@@ -212,10 +212,10 @@ func TestDeleteRepoRefusesWorktree(t *testing.T) {
 func TestRemoteURL(t *testing.T) {
 	_, clone := newFixture(t)
 	for in, want := range map[string]string{
-		"git@github.com:plentymarkets/gotree.git":          "https://github.com/plentymarkets/gotree",
-		"ssh://git@github.com:22/yggdrion/gotree.git":      "https://github.com/yggdrion/gotree",
-		"https://user:tok@github.com/yggdrion/gotree.git/": "https://github.com/yggdrion/gotree",
-		"https://github.com/yggdrion/gotree":               "https://github.com/yggdrion/gotree",
+		"git@github.com:plentymarkets/gotree.git":      "https://github.com/plentymarkets/gotree",
+		"ssh://git@github.com:22/r4b2/gotree.git":      "https://github.com/r4b2/gotree",
+		"https://user:tok@github.com/r4b2/gotree.git/": "https://github.com/r4b2/gotree",
+		"https://github.com/r4b2/gotree":               "https://github.com/r4b2/gotree",
 	} {
 		gitT(t, clone, "remote", "set-url", "origin", in)
 		got, err := RemoteURL(clone)

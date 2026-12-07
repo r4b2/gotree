@@ -8,8 +8,8 @@ import (
 
 	"charm.land/bubbles/v2/textinput"
 	tea "charm.land/bubbletea/v2"
-	"github.com/yggdrion/gotree/internal/config"
-	"github.com/yggdrion/gotree/internal/repo"
+	"github.com/r4b2/gotree/internal/config"
+	"github.com/r4b2/gotree/internal/repo"
 )
 
 const workers = 8
